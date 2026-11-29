@@ -1,9 +1,133 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GTA 6: справочник по-русски | GTA 6 справочник</title><meta name="description" content="Всё про GTA 6 в одном месте: дата выхода, платформы, цена, главные герои, ответы на частые вопросы."><link rel="canonical" href="https://lawago23.github.io/gta6-spravochnik/"><style>body{margin:0;font:17px/1.6 system-ui,sans-serif;background:#0f0f14;color:#eee}header,main,footer{max-width:760px;margin:auto;padding:16px}header h1{font-size:28px;margin:8px 0}nav{display:flex;flex-wrap:wrap;gap:12px}a{color:#ff5a7e}.cards{display:grid;gap:10px}.cards a{display:block;background:#1b1b24;padding:14px;border-radius:10px;text-decoration:none;color:#fff}.cards span{display:block;color:#aaa;font-size:14px}h2{margin-top:28px}.lead{font-size:19px}footer{color:#888;font-size:13px}</style></head><body><header><h1>GTA 6: справочник по-русски</h1><nav><a href="index.html">Главная</a><a href="data-vykhoda.html">Дата выхода</a><a href="platformy.html">Платформы</a><a href="cena-i-izdaniya.html">Цена</a><a href="geroi.html">Герои</a><a href="faq.html">FAQ</a></nav></header><main><p class="lead">Короткий справочник по Grand Theft Auto VI. Только проверенные факты из открытых источников, без выдуманных «слитых» подробностей.</p>
-<div class="cards">
-<a href="data-vykhoda.html"><b>Дата выхода</b><span>Когда выходит игра и на чём</span></a>
-<a href="platformy.html"><b>Платформы</b><span>PS5, Xbox Series X|S, а что с ПК</span></a>
-<a href="cena-i-izdaniya.html"><b>Цена и издания</b><span>Standard и Ultimate</span></a>
-<a href="geroi.html"><b>Герои</b><span>Джейсон и Люсия</span></a>
-<a href="faq.html"><b>Частые вопросы</b><span>Коротко и по делу</span></a>
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GTA 6: справочник по-русски | дата, герои, издания, тест</title>
+<meta name="description" content="Всё про GTA 6: дата выхода, платформы, цена и издания, герои Джейсон и Люсия, тест «какой ты персонаж», частые вопросы.">
+<link rel="canonical" href="https://lawago23.github.io/gta6-spravochnik/">
+<style>
+:root{--p:#ff2e88;--c:#18e0ff;--y:#ffd23f;--bg:#07040f;--card:#150a26}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:#f4eefe;font:17px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;overflow-x:hidden}
+canvas#rain{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.55}
+header.top{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:12px 22px;backdrop-filter:blur(10px);background:rgba(7,4,15,.55);border-bottom:1px solid rgba(255,46,136,.25)}
+.logo{font-weight:900;letter-spacing:2px;background:linear-gradient(90deg,var(--p),var(--c));-webkit-background-clip:text;color:transparent}
+header.top nav{display:flex;gap:18px;font-size:14px}header.top a{color:#d9c8ff;text-decoration:none;transition:.2s}header.top a:hover{color:var(--c);text-shadow:0 0 12px var(--c)}
+.hero{position:relative;min-height:100vh;display:grid;place-items:center;text-align:center;overflow:hidden;z-index:1;padding:90px 20px 40px}
+.sun{position:absolute;left:50%;bottom:12%;width:min(70vw,560px);aspect-ratio:1;border-radius:50%;transform:translateX(-50%);background:linear-gradient(180deg,#ffd23f,#ff2e88 55%,#7a1cff);box-shadow:0 0 120px 20px rgba(255,46,136,.5);animation:pulse 6s ease-in-out infinite}
+.sun::after{content:"";position:absolute;inset:0;border-radius:50%;background:repeating-linear-gradient(180deg,transparent 0 14px,var(--bg) 14px 20px);-webkit-mask:linear-gradient(180deg,transparent 45%,#000 80%);mask:linear-gradient(180deg,transparent 45%,#000 80%)}
+@keyframes pulse{50%{transform:translateX(-50%) scale(1.05);filter:hue-rotate(-18deg)}}
+.palms{position:absolute;left:0;right:0;bottom:0;height:42vh;background:linear-gradient(180deg,transparent,var(--bg) 85%)}
+.grid{position:absolute;left:-50%;right:-50%;bottom:0;height:38vh;background:linear-gradient(var(--c) 1px,transparent 1px) 0 0/100% 38px,linear-gradient(90deg,var(--c) 1px,transparent 1px) 0 0/60px 100%;opacity:.35;transform:perspective(380px) rotateX(62deg);transform-origin:bottom;animation:go 2.2s linear infinite;-webkit-mask:linear-gradient(0deg,#000,transparent 85%);mask:linear-gradient(0deg,#000,transparent 85%)}
+@keyframes go{to{background-position:0 38px,0 0}}
+.hero h1{position:relative;font-size:clamp(70px,17vw,230px);line-height:.9;margin:0;font-weight:900;letter-spacing:-4px;color:#fff;text-shadow:0 0 30px var(--p),0 0 70px var(--p);animation:flick 5s infinite}
+.hero h1 span{display:block;font-size:.28em;letter-spacing:.3em;color:var(--c);text-shadow:0 0 22px var(--c);margin-top:12px}
+@keyframes flick{0%,92%,100%{opacity:1}93%{opacity:.6}94%{opacity:1}96%{opacity:.7}}
+.hero p{position:relative;max-width:620px;margin:22px auto 0;color:#e4d6ff}
+.btns{position:relative;display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;padding:14px 26px;border-radius:50px;font-weight:700;text-decoration:none;color:#fff;background:linear-gradient(90deg,var(--p),#a21cff);box-shadow:0 0 28px rgba(255,46,136,.55);transition:.25s;position:relative;overflow:hidden}
+.btn:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 0 46px var(--p)}
+.btn.o{background:transparent;border:2px solid var(--c);box-shadow:0 0 20px rgba(24,224,255,.35)}
+.marq{position:relative;z-index:1;overflow:hidden;border-block:1px solid rgba(255,46,136,.4);background:#0c0618;padding:12px 0}
+.marq div{display:flex;gap:46px;width:max-content;animation:mq 26s linear infinite;font-weight:900;letter-spacing:3px;color:var(--y);text-shadow:0 0 14px rgba(255,210,63,.6)}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{position:relative;z-index:1;max-width:1050px;margin:auto;padding:90px 20px 20px}
+h2{font-size:clamp(30px,5vw,52px);margin:0 0 8px;background:linear-gradient(90deg,var(--p),var(--c));-webkit-background-clip:text;color:transparent}
+.sub{color:#b9a7dd;margin:0 0 30px}
+.rv{opacity:0;transform:translateY(46px) scale(.97);transition:.8s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+.tl{border-left:2px solid var(--p);margin-left:10px}
+.tl div{position:relative;padding:0 0 28px 26px}
+.tl div::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--c);box-shadow:0 0 16px var(--c)}
+.tl b{color:var(--y)}
+.cnt{display:flex;gap:14px;flex-wrap:wrap;margin-top:8px}.cnt div{background:var(--card);border:1px solid rgba(24,224,255,.4);border-radius:14px;padding:16px 22px;text-align:center;min-width:110px}
+.cnt strong{display:block;font-size:42px;color:var(--c);text-shadow:0 0 18px var(--c)}
+.toggle{display:inline-flex;background:var(--card);border-radius:40px;padding:5px;margin-bottom:22px;border:1px solid rgba(255,46,136,.4)}
+.toggle button{border:0;background:transparent;color:#d9c8ff;padding:10px 22px;border-radius:30px;font:700 15px inherit;cursor:pointer;transition:.3s}
+.toggle button.on{background:linear-gradient(90deg,var(--p),#a21cff);color:#fff;box-shadow:0 0 20px var(--p)}
+.ed{background:var(--card);border:1px solid rgba(255,46,136,.4);border-radius:20px;padding:26px;display:grid;gap:14px}
+.ed .price{font-size:54px;font-weight:900;color:var(--y);text-shadow:0 0 22px rgba(255,210,63,.6);transition:.3s}
+.ed li{list-style:none;padding-left:26px;position:relative}.ed li::before{content:"✔";position:absolute;left:0;color:var(--c)}
+.ed li.no{opacity:.35}.ed li.no::before{content:"✖";color:var(--p)}
+.chars{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:26px}
+.char{perspective:900px}.char .in2{background:linear-gradient(160deg,#2a0d4a,#150a26 60%);border:1px solid rgba(24,224,255,.35);border-radius:22px;padding:34px 26px;min-height:300px;transform-style:preserve-3d;transition:transform .15s,box-shadow .3s;position:relative;overflow:hidden}
+.char .in2:hover{box-shadow:0 0 60px rgba(255,46,136,.5)}
+.char .big{font-size:96px;font-weight:900;line-height:1;opacity:.14;position:absolute;right:14px;top:6px;transform:translateZ(30px)}
+.char h3{font-size:34px;margin:0 0 8px;color:var(--c);transform:translateZ(50px)}.char p{transform:translateZ(30px)}
+.quiz{background:var(--card);border:1px solid rgba(24,224,255,.35);border-radius:22px;padding:28px;min-height:260px}
+.q{display:none}.q.on{display:block;animation:fd .5s}@keyframes fd{from{opacity:0;transform:translateX(30px)}}
+.q h3{margin:0 0 16px;font-size:24px}.opt{display:block;width:100%;text-align:left;margin:9px 0;padding:14px 18px;border-radius:14px;border:1px solid rgba(255,46,136,.5);background:transparent;color:#fff;font:600 16px inherit;cursor:pointer;transition:.2s}
+.opt:hover{background:rgba(255,46,136,.18);transform:translateX(8px);box-shadow:0 0 22px rgba(255,46,136,.4)}
+.bar{height:6px;background:#2a1744;border-radius:4px;margin-bottom:20px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--p),var(--c));transition:.5s}
+.res{display:none;text-align:center}.res.on{display:block;animation:fd .6s}.res h3{font-size:42px;margin:0;color:var(--y);text-shadow:0 0 24px rgba(255,210,63,.6)}
+details{background:var(--card);border:1px solid rgba(255,46,136,.3);border-radius:14px;margin:10px 0;padding:16px 20px;transition:.3s}details[open]{box-shadow:0 0 30px rgba(255,46,136,.3)}
+summary{cursor:pointer;font-weight:700}
+.tg{text-align:center;padding:100px 20px}footer{position:relative;z-index:1;text-align:center;color:#8a79ad;font-size:13px;padding:40px 20px 60px}
+.bonus{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:6px}.bonus a{background:var(--card);border:1px dashed var(--c);border-radius:16px;padding:20px;text-decoration:none;color:#fff;transition:.3s}.bonus a:hover{transform:translateY(-6px) rotate(-1deg);box-shadow:0 0 30px rgba(24,224,255,.4)}.bonus span{display:block;color:#9fe9ff;font-size:14px}
+@media(max-width:700px){header.top nav{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style></head><body>
+<canvas id="rain"></canvas>
+<header class="top"><div class="logo">GTA&nbsp;VI&nbsp;GUIDE</div><nav><a href="#date">Дата</a><a href="#edition">Издания</a><a href="#heroes">Герои</a><a href="#quiz">Тест</a><a href="#faq">FAQ</a></nav></header>
+
+<div class="hero" id="top">
+ <div class="sun"></div><div class="grid"></div><div class="palms"></div>
+ <div><h1>GTA<br>VI<span>ДОБРО ПОЖАЛОВАТЬ В ЛЕОНИДУ</span></h1>
+ <p>Справочник на русском: дата, издания, герои и тест, на кого из них ты похож. Без слитых выдумок, только факты из открытых источников.</p>
+ <div class="btns"><a class="btn" href="#quiz">Пройти тест</a><a class="btn o" href="https://t.me/lovgtatopbot">Смешные моменты в Telegram</a></div></div>
 </div>
-<h2>Свежие нарезки</h2><p>Смешные моменты стримеров по GTA 6 каждый день в Telegram: <a href="https://t.me/lovgtatopbot">канал «GTA 6»</a>.</p></main><footer>Неофициальный фан-сайт, не связан с Rockstar Games или Take-Two. Информация по открытым источникам.</footer></body></html>
+<div class="marq"><div><span>GTA VI</span><span>LEONIDA</span><span>VICE CITY</span><span>JASON &amp; LUCIA</span><span>19.11.2026</span><span>GTA VI</span><span>LEONIDA</span><span>VICE CITY</span><span>JASON &amp; LUCIA</span><span>19.11.2026</span><span>GTA VI</span><span>LEONIDA</span><span>VICE CITY</span><span>JASON &amp; LUCIA</span><span>19.11.2026</span><span>GTA VI</span><span>LEONIDA</span><span>VICE CITY</span><span>JASON &amp; LUCIA</span><span>19.11.2026</span></div></div>
+
+<section id="date"><h2 class="rv">Дата выхода</h2><p class="sub rv">Релиз Grand Theft Auto VI назначен на 19 ноября 2026 года.</p>
+<div class="cnt rv" id="cnt"></div>
+<div class="tl rv" style="margin-top:34px"><div><b>26 мая 2026</b><br>Первая дата релиза.</div><div><b>Перенос</b><br>Rockstar сдвинула релиз, чтобы доработать игру.</div><div><b>19 ноября 2026</b><br>Релиз на PlayStation 5 и Xbox Series X|S.</div><div><b>ПК</b><br>Дата отдельно не объявлена.</div></div></section>
+
+<section id="edition"><h2 class="rv">Издания и цена</h2><p class="sub rv">По данным СМИ. Источники немного расходятся, финальную цену смотри в магазине своей платформы.</p>
+<div class="toggle rv"><button class="on" data-e="s">Standard</button><button data-e="u">Ultimate</button></div>
+<div class="ed rv"><div class="price" id="pr">$79.99</div><ul id="fl"></ul><div class="sub" style="margin:0" id="vs"></div></div></section>
+
+<section id="heroes"><h2 class="rv">Герои</h2><p class="sub rv">Наведи курсор на карточку (на телефоне проведи пальцем).</p>
+<div class="chars"><div class="char rv"><div class="in2"><div class="big">J</div><h3>Джейсон</h3><p>Один из двух главных героев. Вместе с Люсией показан в трейлерах как пара, вокруг которой строится сюжет.</p></div></div>
+<div class="char rv"><div class="in2"><div class="big">L</div><h3>Люсия</h3><p>Вторая главная героиня. Действие игры происходит в вымышленном штате Леонида, прообраз которого Флорида.</p></div></div></div></section>
+
+<section id="quiz"><h2 class="rv">Тест: какой ты персонаж?</h2><p class="sub rv">5 вопросов, 20 секунд.</p>
+<div class="quiz rv"><div class="bar"><i id="qb"></i></div><div id="qs"></div>
+<div class="res" id="res"><h3 id="rt"></h3><p id="rd"></p><button class="btn" onclick="restart()">Пройти ещё раз</button></div></div></section>
+
+<section id="faq"><h2 class="rv">Частые вопросы</h2>
+<details class="rv"><summary>Когда выходит GTA 6?</summary><p>Релиз назначен на 19 ноября 2026 года.</p></details>
+<details class="rv"><summary>На каких платформах?</summary><p>PS5 и Xbox Series X|S. Версия для ПК без даты.</p></details>
+<details class="rv"><summary>Сколько стоит?</summary><p>По данным СМИ: около $79.99 (Standard) и $99.99 (Ultimate).</p></details>
+<details class="rv"><summary>Кто главные герои?</summary><p>Джейсон и Люсия.</p></details>
+<p class="rv"><a href="faq.html" style="color:var(--c)">Все вопросы</a> · <a href="data-vykhoda.html" style="color:var(--c)">Дата выхода</a> · <a href="platformy.html" style="color:var(--c)">Платформы</a> · <a href="cena-i-izdaniya.html" style="color:var(--c)">Цена</a> · <a href="geroi.html" style="color:var(--c)">Герои</a></p></section>
+
+<section class="tg"><h2 class="rv">Каждый день смешные моменты</h2><p class="sub rv">Нарезки лучших стримеров по GTA 6</p><a class="btn rv" href="https://t.me/lovgtatopbot">Открыть Telegram-канал</a></section>
+<footer>Неофициальный фан-сайт, не связан с Rockstar Games или Take-Two. Информация по открытым источникам.</footer>
+
+<script>
+// неоновый дождь
+const cv=document.getElementById('rain'),cx=cv.getContext('2d');let W,H,dr=[];
+function rs(){W=cv.width=innerWidth;H=cv.height=innerHeight;dr=Array.from({length:Math.min(140,W/8)},()=>({x:Math.random()*W,y:Math.random()*H,v:3+Math.random()*6,l:10+Math.random()*24,c:Math.random()<.5?'#ff2e88':'#18e0ff'}))}
+rs();addEventListener('resize',rs);
+(function f(){cx.clearRect(0,0,W,H);for(const d of dr){cx.strokeStyle=d.c;cx.globalAlpha=.55;cx.beginPath();cx.moveTo(d.x,d.y);cx.lineTo(d.x-d.l*.18,d.y+d.l);cx.stroke();d.y+=d.v;if(d.y>H){d.y=-30;d.x=Math.random()*W}}requestAnimationFrame(f)})();
+// появление при скролле
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+// параллакс солнца
+addEventListener('scroll',()=>{const s=scrollY;document.querySelector('.sun').style.bottom=(12-s*.02)+'%';document.querySelector('.hero h1').style.transform='translateY('+s*.25+'px)'});
+// счётчик дней
+(function(){const t=new Date('2026-11-19T00:00:00'),d=Math.floor((Date.now()-t)/864e5);const el=document.getElementById('cnt');
+el.innerHTML=d>=0?'<div><strong id="n">0</strong>дней с релиза</div>':'<div><strong id="n">0</strong>дней до релиза</div>';
+const target=Math.abs(d);let i=0;const iv=setInterval(()=>{i+=Math.max(1,Math.ceil(target/40));if(i>=target){i=target;clearInterval(iv)}document.getElementById('n').textContent=i},30)})();
+// издания
+const E={s:{p:'$79.99',f:[['Полная игра',1],['Релиз 19.11.2026',1],['Бонусный контент Ultimate',0]],v:'Базовая версия игры.'},u:{p:'$99.99',f:[['Полная игра',1],['Релиз 19.11.2026',1],['Бонусный контент Ultimate (например, внутриигровая одежда)',1]],v:'Разница по цене около $20 за бонусы.'}};
+function ed(k){document.getElementById('pr').textContent=E[k].p;document.getElementById('fl').innerHTML=E[k].f.map(a=>'<li class="'+(a[1]?'':'no')+'">'+a[0]+'</li>').join('');document.getElementById('vs').textContent=E[k].v}
+document.querySelectorAll('.toggle button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.toggle button').forEach(x=>x.classList.remove('on'));b.classList.add('on');ed(b.dataset.e)});ed('s');
+// 3D-наклон
+document.querySelectorAll('.char .in2').forEach(c=>{c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='rotateY('+x*22+'deg) rotateX('+(-y*22)+'deg)'});c.addEventListener('pointerleave',()=>c.style.transform='')});
+// тест
+const Q=[['Твой план на вечер?',['Тихий спокойный вечер вдвоём','Ограбить что-нибудь','Поехать куда глаза глядят']],['Что важнее?',['Верность','Деньги','Свобода']],['Твоя машина?',['Надёжная','Быстрая и дерзкая','Любая, лишь бы ехала']],['Как ты решаешь проблему?',['Думаю и планирую','Иду напролом','Импровизирую']],['Где твоё место?',['Рядом с близкими','В центре событий','Где-то у океана']]];
+const R=[['Джейсон','Спокойный и надёжный: сначала думаешь, потом действуешь, и за своих горой.'],['Люсия','Напористая и решительная: берёшь своё и не боишься рисковать.']];
+let qi=0,sc=0;const qs=document.getElementById('qs');
+Q.forEach((q,i)=>{const d=document.createElement('div');d.className='q';d.innerHTML='<h3>'+q[0]+'</h3>'+q[1].map((o,j)=>'<button class="opt" data-j="'+j+'">'+o+'</button>').join('');qs.appendChild(d)});
+function show(){document.querySelectorAll('.q').forEach((e,i)=>e.classList.toggle('on',i===qi));document.getElementById('qb').style.width=(qi/Q.length*100)+'%'}
+qs.addEventListener('click',e=>{if(!e.target.classList.contains('opt'))return;sc+=e.target.dataset.j==='0'?0:1;qi++;if(qi>=Q.length){qs.style.display='none';document.getElementById('qb').style.width='100%';const r=R[sc>=3?1:0];document.getElementById('rt').textContent='Ты — '+r[0];document.getElementById('rd').textContent=r[1];document.getElementById('res').classList.add('on')}else show()});
+function restart(){qi=0;sc=0;qs.style.display='block';document.getElementById('res').classList.remove('on');show()}show();
+</script></body></html>
